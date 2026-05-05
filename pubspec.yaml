@@ -1,0 +1,22 @@
+name: sop_clock
+description: 极简自律打卡App
+version: 1.0.0
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  flutter_slidable: ^4.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  hive_generator: 2.0.1
+  build_runner: ^2.4.0
+
+flutter:
+  uses-material-design: true

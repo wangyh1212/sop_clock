@@ -1,0 +1,5 @@
+package com.example.sop_clock
+
+import io.flutter.embedding.android.FlutterActivity
+
+class MainActivity: FlutterActivity()
